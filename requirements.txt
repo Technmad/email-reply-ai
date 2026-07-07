@@ -1,0 +1,9 @@
+scikit-learn>=1.3.0  # required: TF-IDF (fallback relevance metric + retrieval)
+groq>=1.5.0          # optional: Groq reply generation + the LLM-as-judge dimension
+anthropic>=0.40.0    # optional: Claude reply generation
+python-dotenv>=1.0.0 # optional: auto-loads a .env file so keys don't need manual export
+
+# Optional: enables SEMANTIC retrieval + semantic relevance metric (all-MiniLM-L6-v2,
+# local/free). Without it the system automatically falls back to TF-IDF, so the
+# pipeline still runs end-to-end. This is a large dependency (pulls in torch).
+sentence-transformers>=2.2.0

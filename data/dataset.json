@@ -1,0 +1,854 @@
+[
+  {
+    "id": "EM-037",
+    "category": "technical_support",
+    "tone": "confused",
+    "customer_name": "Noah Fischer",
+    "subject": "smart thermostat not syncing",
+    "body": "Could you help me understand something? My smart thermostat stopped syncing with the app since June 12. Let me know what you think.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your smart thermostat from Settings > Devices? If that doesn't fix it by June 12, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-002",
+    "category": "refund_request",
+    "tone": "frustrated",
+    "customer_name": "Carlos Vidal",
+    "subject": "Refund for order ORD-87397",
+    "body": "This is honestly ridiculous. I'd like a refund for my wireless keyboard (SKU-2291), order ORD-87397, purchased on June 12. The amount charged was $89.0 and I no longer need it. Please fix this ASAP.",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-87397",
+      "state refund amount $89.0",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nThank you for reaching out, and I'm sorry the wireless keyboard (SKU-2291) didn't work out for you. I've confirmed order ORD-87397 and processed a refund of $89.0 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-041",
+    "category": "technical_support",
+    "tone": "polite",
+    "customer_name": "Daniel Ortiz",
+    "subject": "USB-C dock not syncing",
+    "body": "Hi there, My USB-C dock stopped syncing with the app since June 12. Appreciate your help as always.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your USB-C dock from Settings > Devices? If that doesn't fix it by June 12, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-006",
+    "category": "refund_request",
+    "tone": "confused",
+    "customer_name": "Noah Fischer",
+    "subject": "Refund for order ORD-59615",
+    "body": "I'm a bit lost on this one. I'd like a refund for my wireless keyboard (SKU-2291), order ORD-59615, purchased on July 3. The amount charged was $19.99 and I no longer need it. Let me know what you think.",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-59615",
+      "state refund amount $19.99",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nThank you for reaching out, and I'm sorry the wireless keyboard (SKU-2291) didn't work out for you. I've confirmed order ORD-59615 and processed a refund of $19.99 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-046",
+    "category": "general_inquiry",
+    "tone": "polite",
+    "customer_name": "Wei Zhang",
+    "subject": "Question about USB-C dock",
+    "body": "Thanks in advance for your help. Can you tell me more about the USB-C dock and whether it fits our team's needs? Thanks so much!",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nHappy to help! The USB-C dock is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-053",
+    "category": "positive_feedback",
+    "tone": "urgent",
+    "customer_name": "Amara Obi",
+    "subject": "Loving the smart thermostat",
+    "body": "Please treat this as urgent. Just wanted to say the smart thermostat has been great, especially after your team helped with the setup on July 1. Time is critical here.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-015",
+    "category": "billing_issue",
+    "tone": "frustrated",
+    "customer_name": "Mei Tanaka",
+    "subject": "Unexpected charge of $49.99",
+    "body": "I've had it with this issue. I was charged $49.99 for my fitness tracker on July 3 but I wasn't expecting that. Can you explain this charge? I expect a real resolution this time.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $49.99",
+      "reference date July 3",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Mei Tanaka,\n\nThanks for flagging this. I looked into the $49.99 charge from July 3 and can confirm it corresponds to your fitness tracker renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-012",
+    "category": "shipping_delay",
+    "tone": "confused",
+    "customer_name": "Aiden Kim",
+    "subject": "Order ORD-28726 hasn't arrived",
+    "body": "I'm a bit lost on this one. My fitness tracker (order ORD-28726) was supposed to arrive by June 20 and it's now 5 days late. Just trying to understand next steps.",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-28726",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Aiden Kim,\n\nI'm sorry for the delay with order ORD-28726 - that's not the experience we want for you. I've checked with our courier and your fitness tracker is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  },
+  {
+    "id": "EM-010",
+    "category": "shipping_delay",
+    "tone": "confused",
+    "customer_name": "Wei Zhang",
+    "subject": "Order ORD-59735 hasn't arrived",
+    "body": "I'm not totally sure what happened here. My fitness tracker (order ORD-59735) was supposed to arrive by July 3 and it's now 5 days late. Let me know what you think.",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-59735",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nI'm sorry for the delay with order ORD-59735 - that's not the experience we want for you. I've checked with our courier and your fitness tracker is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  },
+  {
+    "id": "EM-022",
+    "category": "account_access",
+    "tone": "polite",
+    "customer_name": "Fatima Khan",
+    "subject": "Can't log into my account",
+    "body": "Hi there, I've been locked out of my account since July 3 and the password reset email never arrives. Thanks so much!",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Fatima Khan,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-004",
+    "category": "refund_request",
+    "tone": "polite",
+    "customer_name": "Priya Nair",
+    "subject": "Refund for order ORD-65392",
+    "body": "Thanks in advance for your help. I'd like a refund for my noise-cancelling headphones, order ORD-65392, purchased on June 28. The amount charged was $49.99 and I no longer need it. Thanks so much!",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-65392",
+      "state refund amount $49.99",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nThank you for reaching out, and I'm sorry the noise-cancelling headphones didn't work out for you. I've confirmed order ORD-65392 and processed a refund of $49.99 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-001",
+    "category": "refund_request",
+    "tone": "polite",
+    "customer_name": "Carlos Vidal",
+    "subject": "Refund for order ORD-13278",
+    "body": "Hope you're doing well! I'd like a refund for my wireless keyboard (SKU-2291), order ORD-13278, purchased on June 28. The amount charged was $199.0 and I no longer need it. Thanks so much!",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-13278",
+      "state refund amount $199.0",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nThank you for reaching out, and I'm sorry the wireless keyboard (SKU-2291) didn't work out for you. I've confirmed order ORD-13278 and processed a refund of $199.0 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-020",
+    "category": "account_access",
+    "tone": "urgent",
+    "customer_name": "Wei Zhang",
+    "subject": "Can't log into my account",
+    "body": "I need this resolved today. I've been locked out of my account since June 28 and the password reset email never arrives. Please respond as soon as possible.",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-023",
+    "category": "account_access",
+    "tone": "frustrated",
+    "customer_name": "Priya Nair",
+    "subject": "Can't log into my account",
+    "body": "I'm really annoyed about this. I've been locked out of my account since June 20 and the password reset email never arrives. Please fix this ASAP.",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-058",
+    "category": "feature_request",
+    "tone": "urgent",
+    "customer_name": "Fatima Khan",
+    "subject": "Feature request for fitness tracker",
+    "body": "Please treat this as urgent. It would be great if the fitness tracker supported better reporting/export options. Please respond as soon as possible.",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Fatima Khan,\n\nThanks for the suggestion - better reporting/export for the fitness tracker is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-059",
+    "category": "feature_request",
+    "tone": "frustrated",
+    "customer_name": "Amara Obi",
+    "subject": "Feature request for USB-C dock",
+    "body": "This is honestly ridiculous. It would be great if the USB-C dock supported better reporting/export options. I expect a real resolution this time.",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nThanks for the suggestion - better reporting/export for the USB-C dock is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-027",
+    "category": "product_defect",
+    "tone": "polite",
+    "customer_name": "Daniel Ortiz",
+    "subject": "annual license arrived damaged",
+    "body": "Thanks in advance for your help. The annual license from order ORD-35112 arrived damaged/not working. Thanks so much!",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-35112",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nI'm really sorry to hear the annual license from order ORD-35112 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-014",
+    "category": "billing_issue",
+    "tone": "frustrated",
+    "customer_name": "Daniel Ortiz",
+    "subject": "Unexpected charge of $24.5",
+    "body": "I'm really annoyed about this. I was charged $24.5 for my noise-cancelling headphones on July 1 but I wasn't expecting that. Can you explain this charge? I expect a real resolution this time.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $24.5",
+      "reference date July 1",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nThanks for flagging this. I looked into the $24.5 charge from July 1 and can confirm it corresponds to your noise-cancelling headphones renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-026",
+    "category": "product_defect",
+    "tone": "urgent",
+    "customer_name": "Aiden Kim",
+    "subject": "fitness tracker arrived damaged",
+    "body": "Please treat this as urgent. The fitness tracker from order ORD-17100 arrived damaged/not working. Time is critical here.",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-17100",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Aiden Kim,\n\nI'm really sorry to hear the fitness tracker from order ORD-17100 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-007",
+    "category": "shipping_delay",
+    "tone": "frustrated",
+    "customer_name": "Amara Obi",
+    "subject": "Order ORD-16006 hasn't arrived",
+    "body": "This is honestly ridiculous. My wireless keyboard (SKU-2291) (order ORD-16006) was supposed to arrive by June 20 and it's now 7 days late. Please fix this ASAP.",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-16006",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nI'm sorry for the delay with order ORD-16006 - that's not the experience we want for you. I've checked with our courier and your wireless keyboard (SKU-2291) is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  },
+  {
+    "id": "EM-024",
+    "category": "account_access",
+    "tone": "polite",
+    "customer_name": "Noah Fischer",
+    "subject": "Can't log into my account",
+    "body": "Hi there, I've been locked out of my account since July 1 and the password reset email never arrives. Appreciate your help as always.",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-013",
+    "category": "billing_issue",
+    "tone": "urgent",
+    "customer_name": "Mei Tanaka",
+    "subject": "Unexpected charge of $24.5",
+    "body": "I need this resolved today. I was charged $24.5 for my USB-C dock on June 20 but I wasn't expecting that. Can you explain this charge? Please respond as soon as possible.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $24.5",
+      "reference date June 20",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Mei Tanaka,\n\nThanks for flagging this. I looked into the $24.5 charge from June 20 and can confirm it corresponds to your USB-C dock renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-057",
+    "category": "feature_request",
+    "tone": "polite",
+    "customer_name": "Daniel Ortiz",
+    "subject": "Feature request for annual license",
+    "body": "Hope you're doing well! It would be great if the annual license supported better reporting/export options. Thanks so much!",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nThanks for the suggestion - better reporting/export for the annual license is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-025",
+    "category": "product_defect",
+    "tone": "urgent",
+    "customer_name": "Fatima Khan",
+    "subject": "fitness tracker arrived damaged",
+    "body": "This is time-sensitive. The fitness tracker from order ORD-63354 arrived damaged/not working. Time is critical here.",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-63354",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Fatima Khan,\n\nI'm really sorry to hear the fitness tracker from order ORD-63354 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-048",
+    "category": "general_inquiry",
+    "tone": "urgent",
+    "customer_name": "Sofia Rossi",
+    "subject": "Question about smart thermostat",
+    "body": "This is time-sensitive. Can you tell me more about the smart thermostat and whether it fits our team's needs? Time is critical here.",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Sofia Rossi,\n\nHappy to help! The smart thermostat is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-003",
+    "category": "refund_request",
+    "tone": "polite",
+    "customer_name": "Noah Fischer",
+    "subject": "Refund for order ORD-83563",
+    "body": "Thanks in advance for your help. I'd like a refund for my Pro Plan subscription, order ORD-83563, purchased on July 3. The amount charged was $24.5 and I no longer need it. Appreciate your help as always.",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-83563",
+      "state refund amount $24.5",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nThank you for reaching out, and I'm sorry the Pro Plan subscription didn't work out for you. I've confirmed order ORD-83563 and processed a refund of $24.5 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-035",
+    "category": "cancellation_request",
+    "tone": "confused",
+    "customer_name": "Carlos Vidal",
+    "subject": "Cancel my standing desk",
+    "body": "Could you help me understand something? I want to cancel my standing desk effective immediately. Just trying to understand next steps.",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nYour standing desk has been cancelled effective July 1. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-038",
+    "category": "technical_support",
+    "tone": "confused",
+    "customer_name": "Grace Mensah",
+    "subject": "smart thermostat not syncing",
+    "body": "I'm a bit lost on this one. My smart thermostat stopped syncing with the app since July 3. Let me know what you think.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Grace Mensah,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your smart thermostat from Settings > Devices? If that doesn't fix it by July 3, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-044",
+    "category": "general_inquiry",
+    "tone": "polite",
+    "customer_name": "Priya Nair",
+    "subject": "Question about smart thermostat",
+    "body": "Hi there, Can you tell me more about the smart thermostat and whether it fits our team's needs? Thanks so much!",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nHappy to help! The smart thermostat is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-060",
+    "category": "feature_request",
+    "tone": "polite",
+    "customer_name": "Fatima Khan",
+    "subject": "Feature request for noise-cancelling headphones",
+    "body": "Hope you're doing well! It would be great if the noise-cancelling headphones supported better reporting/export options. Appreciate your help as always.",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Fatima Khan,\n\nThanks for the suggestion - better reporting/export for the noise-cancelling headphones is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-008",
+    "category": "shipping_delay",
+    "tone": "confused",
+    "customer_name": "Aiden Kim",
+    "subject": "Order ORD-69429 hasn't arrived",
+    "body": "Could you help me understand something? My smart thermostat (order ORD-69429) was supposed to arrive by June 28 and it's now 5 days late. Let me know what you think.",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-69429",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Aiden Kim,\n\nI'm sorry for the delay with order ORD-69429 - that's not the experience we want for you. I've checked with our courier and your smart thermostat is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  },
+  {
+    "id": "EM-019",
+    "category": "account_access",
+    "tone": "urgent",
+    "customer_name": "Fatima Khan",
+    "subject": "Can't log into my account",
+    "body": "I need this resolved today. I've been locked out of my account since June 12 and the password reset email never arrives. Please respond as soon as possible.",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Fatima Khan,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-005",
+    "category": "refund_request",
+    "tone": "confused",
+    "customer_name": "Daniel Ortiz",
+    "subject": "Refund for order ORD-22676",
+    "body": "I'm not totally sure what happened here. I'd like a refund for my USB-C dock, order ORD-22676, purchased on June 28. The amount charged was $49.99 and I no longer need it. Just trying to understand next steps.",
+    "key_points": [
+      "acknowledge refund request",
+      "reference order ORD-22676",
+      "state refund amount $49.99",
+      "give refund timeline"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nThank you for reaching out, and I'm sorry the USB-C dock didn't work out for you. I've confirmed order ORD-22676 and processed a refund of $49.99 back to your original payment method. You should see it reflected within 5-7 business days.\n\nIs there anything else I can help with?\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-042",
+    "category": "technical_support",
+    "tone": "frustrated",
+    "customer_name": "Wei Zhang",
+    "subject": "fitness tracker not syncing",
+    "body": "This is honestly ridiculous. My fitness tracker stopped syncing with the app since July 1. Please fix this ASAP.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your fitness tracker from Settings > Devices? If that doesn't fix it by July 1, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-054",
+    "category": "positive_feedback",
+    "tone": "confused",
+    "customer_name": "Noah Fischer",
+    "subject": "Loving the noise-cancelling headphones",
+    "body": "Could you help me understand something? Just wanted to say the noise-cancelling headphones has been great, especially after your team helped with the setup on July 1. Let me know what you think.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-050",
+    "category": "positive_feedback",
+    "tone": "urgent",
+    "customer_name": "Liam O'Connor",
+    "subject": "Loving the noise-cancelling headphones",
+    "body": "This is time-sensitive. Just wanted to say the noise-cancelling headphones has been great, especially after your team helped with the setup on June 12. Time is critical here.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Liam O'Connor,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-032",
+    "category": "cancellation_request",
+    "tone": "polite",
+    "customer_name": "Priya Nair",
+    "subject": "Cancel my Pro Plan subscription",
+    "body": "Hope you're doing well! I want to cancel my Pro Plan subscription effective immediately. Thanks so much!",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nYour Pro Plan subscription has been cancelled effective July 3. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-056",
+    "category": "feature_request",
+    "tone": "confused",
+    "customer_name": "Grace Mensah",
+    "subject": "Feature request for annual license",
+    "body": "I'm a bit lost on this one. It would be great if the annual license supported better reporting/export options. Just trying to understand next steps.",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Grace Mensah,\n\nThanks for the suggestion - better reporting/export for the annual license is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-018",
+    "category": "billing_issue",
+    "tone": "frustrated",
+    "customer_name": "Wei Zhang",
+    "subject": "Unexpected charge of $49.99",
+    "body": "I'm really annoyed about this. I was charged $49.99 for my Pro Plan subscription on July 1 but I wasn't expecting that. Can you explain this charge? I expect a real resolution this time.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $49.99",
+      "reference date July 1",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nThanks for flagging this. I looked into the $49.99 charge from July 1 and can confirm it corresponds to your Pro Plan subscription renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-016",
+    "category": "billing_issue",
+    "tone": "urgent",
+    "customer_name": "Carlos Vidal",
+    "subject": "Unexpected charge of $49.99",
+    "body": "I need this resolved today. I was charged $49.99 for my standing desk on July 1 but I wasn't expecting that. Can you explain this charge? Time is critical here.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $49.99",
+      "reference date July 1",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nThanks for flagging this. I looked into the $49.99 charge from July 1 and can confirm it corresponds to your standing desk renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-017",
+    "category": "billing_issue",
+    "tone": "polite",
+    "customer_name": "Noah Fischer",
+    "subject": "Unexpected charge of $19.99",
+    "body": "Hope you're doing well! I was charged $19.99 for my noise-cancelling headphones on June 28 but I wasn't expecting that. Can you explain this charge? Appreciate your help as always.",
+    "key_points": [
+      "explain the charge",
+      "reference amount $19.99",
+      "reference date June 28",
+      "offer resolution if it was an error"
+    ],
+    "gold_reply": "Hi Noah Fischer,\n\nThanks for flagging this. I looked into the $19.99 charge from June 28 and can confirm it corresponds to your noise-cancelling headphones renewal. I've attached the invoice for your records. If you'd like to cancel or change your plan going forward, I'm happy to help with that too.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-045",
+    "category": "general_inquiry",
+    "tone": "polite",
+    "customer_name": "Carlos Vidal",
+    "subject": "Question about wireless keyboard (SKU-2291)",
+    "body": "Hope you're doing well! Can you tell me more about the wireless keyboard (SKU-2291) and whether it fits our team's needs? Thanks so much!",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nHappy to help! The wireless keyboard (SKU-2291) is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-031",
+    "category": "cancellation_request",
+    "tone": "frustrated",
+    "customer_name": "Wei Zhang",
+    "subject": "Cancel my annual license",
+    "body": "I've had it with this issue. I want to cancel my annual license effective immediately. I expect a real resolution this time.",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nYour annual license has been cancelled effective June 12. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-011",
+    "category": "shipping_delay",
+    "tone": "confused",
+    "customer_name": "Priya Nair",
+    "subject": "Order ORD-62581 hasn't arrived",
+    "body": "I'm not totally sure what happened here. My standing desk (order ORD-62581) was supposed to arrive by June 12 and it's now 5 days late. Just trying to understand next steps.",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-62581",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nI'm sorry for the delay with order ORD-62581 - that's not the experience we want for you. I've checked with our courier and your standing desk is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  },
+  {
+    "id": "EM-051",
+    "category": "positive_feedback",
+    "tone": "frustrated",
+    "customer_name": "Aiden Kim",
+    "subject": "Loving the wireless keyboard (SKU-2291)",
+    "body": "I've had it with this issue. Just wanted to say the wireless keyboard (SKU-2291) has been great, especially after your team helped with the setup on June 20. I expect a real resolution this time.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Aiden Kim,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-055",
+    "category": "feature_request",
+    "tone": "confused",
+    "customer_name": "Liam O'Connor",
+    "subject": "Feature request for smart thermostat",
+    "body": "Could you help me understand something? It would be great if the smart thermostat supported better reporting/export options. Just trying to understand next steps.",
+    "key_points": [
+      "acknowledge the request",
+      "set expectation on roadmap",
+      "thank for feedback"
+    ],
+    "gold_reply": "Hi Liam O'Connor,\n\nThanks for the suggestion - better reporting/export for the smart thermostat is genuinely useful feedback. I've logged this with our product team for consideration in an upcoming release. I can't promise a timeline yet, but I'll update you if it ships.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-028",
+    "category": "product_defect",
+    "tone": "frustrated",
+    "customer_name": "Liam O'Connor",
+    "subject": "fitness tracker arrived damaged",
+    "body": "This is honestly ridiculous. The fitness tracker from order ORD-42742 arrived damaged/not working. Please fix this ASAP.",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-42742",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Liam O'Connor,\n\nI'm really sorry to hear the fitness tracker from order ORD-42742 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-033",
+    "category": "cancellation_request",
+    "tone": "frustrated",
+    "customer_name": "Wei Zhang",
+    "subject": "Cancel my wireless keyboard (SKU-2291)",
+    "body": "I've had it with this issue. I want to cancel my wireless keyboard (SKU-2291) effective immediately. Please fix this ASAP.",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nYour wireless keyboard (SKU-2291) has been cancelled effective June 20. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-047",
+    "category": "general_inquiry",
+    "tone": "polite",
+    "customer_name": "Amara Obi",
+    "subject": "Question about wireless keyboard (SKU-2291)",
+    "body": "Hope you're doing well! Can you tell me more about the wireless keyboard (SKU-2291) and whether it fits our team's needs? Appreciate your help as always.",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nHappy to help! The wireless keyboard (SKU-2291) is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-040",
+    "category": "technical_support",
+    "tone": "urgent",
+    "customer_name": "Amara Obi",
+    "subject": "standing desk not syncing",
+    "body": "This is time-sensitive. My standing desk stopped syncing with the app since June 28. Please respond as soon as possible.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your standing desk from Settings > Devices? If that doesn't fix it by June 28, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-029",
+    "category": "product_defect",
+    "tone": "polite",
+    "customer_name": "Daniel Ortiz",
+    "subject": "annual license arrived damaged",
+    "body": "Thanks in advance for your help. The annual license from order ORD-31798 arrived damaged/not working. Thanks so much!",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-31798",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nI'm really sorry to hear the annual license from order ORD-31798 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-049",
+    "category": "positive_feedback",
+    "tone": "confused",
+    "customer_name": "Daniel Ortiz",
+    "subject": "Loving the smart thermostat",
+    "body": "I'm not totally sure what happened here. Just wanted to say the smart thermostat has been great, especially after your team helped with the setup on July 3. Let me know what you think.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-021",
+    "category": "account_access",
+    "tone": "urgent",
+    "customer_name": "Amara Obi",
+    "subject": "Can't log into my account",
+    "body": "I need this resolved today. I've been locked out of my account since June 28 and the password reset email never arrives. Please respond as soon as possible.",
+    "key_points": [
+      "acknowledge login issue",
+      "provide concrete next step",
+      "mention timeframe"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nSorry for the trouble logging in. I've manually triggered a password reset email to your registered address - please check spam/junk folders too. If it still doesn't arrive in the next 15 minutes, reply here and I'll reset it directly from our end.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-039",
+    "category": "technical_support",
+    "tone": "confused",
+    "customer_name": "Wei Zhang",
+    "subject": "smart thermostat not syncing",
+    "body": "Could you help me understand something? My smart thermostat stopped syncing with the app since July 3. Let me know what you think.",
+    "key_points": [
+      "acknowledge technical issue",
+      "provide troubleshooting step",
+      "offer escalation path"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nThanks for the details. This usually happens after an app update - could you try unpairing and re-pairing your smart thermostat from Settings > Devices? If that doesn't fix it by July 3, reply here and I'll escalate to our hardware team directly.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-036",
+    "category": "cancellation_request",
+    "tone": "frustrated",
+    "customer_name": "Daniel Ortiz",
+    "subject": "Cancel my Pro Plan subscription",
+    "body": "I've had it with this issue. I want to cancel my Pro Plan subscription effective immediately. Please fix this ASAP.",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Daniel Ortiz,\n\nYour Pro Plan subscription has been cancelled effective July 3. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-034",
+    "category": "cancellation_request",
+    "tone": "confused",
+    "customer_name": "Mei Tanaka",
+    "subject": "Cancel my Pro Plan subscription",
+    "body": "Could you help me understand something? I want to cancel my Pro Plan subscription effective immediately. Let me know what you think.",
+    "key_points": [
+      "confirm cancellation",
+      "state effective date",
+      "mention any refund/proration policy"
+    ],
+    "gold_reply": "Hi Mei Tanaka,\n\nYour Pro Plan subscription has been cancelled effective July 1. You won't be charged again, and you'll retain access until the end of the current billing period. Let me know if you'd like feedback on why you're leaving - it helps us improve.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-043",
+    "category": "general_inquiry",
+    "tone": "polite",
+    "customer_name": "Amara Obi",
+    "subject": "Question about noise-cancelling headphones",
+    "body": "Thanks in advance for your help. Can you tell me more about the noise-cancelling headphones and whether it fits our team's needs? Thanks so much!",
+    "key_points": [
+      "answer the question",
+      "offer further help"
+    ],
+    "gold_reply": "Hi Amara Obi,\n\nHappy to help! The noise-cancelling headphones is built for growing teams and typically fits well if you're looking for reliability and easy setup. I'm glad to hop on a quick call if that's useful, or share more documentation - just let me know what's most helpful.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-030",
+    "category": "product_defect",
+    "tone": "confused",
+    "customer_name": "Wei Zhang",
+    "subject": "USB-C dock arrived damaged",
+    "body": "Could you help me understand something? The USB-C dock from order ORD-10282 arrived damaged/not working. Just trying to understand next steps.",
+    "key_points": [
+      "apologize for defect",
+      "reference order ORD-10282",
+      "offer replacement or refund",
+      "provide next step"
+    ],
+    "gold_reply": "Hi Wei Zhang,\n\nI'm really sorry to hear the USB-C dock from order ORD-10282 arrived damaged - that's definitely not okay. I've queued a free replacement for you, no need to return the faulty unit. It should ship within 24 hours.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-052",
+    "category": "positive_feedback",
+    "tone": "confused",
+    "customer_name": "Priya Nair",
+    "subject": "Loving the annual license",
+    "body": "I'm a bit lost on this one. Just wanted to say the annual license has been great, especially after your team helped with the setup on June 12. Let me know what you think.",
+    "key_points": [
+      "thank the customer",
+      "acknowledge specific praise"
+    ],
+    "gold_reply": "Hi Priya Nair,\n\nThank you so much for the kind words - it really made our day! I'll pass this along to the team that helped with your setup. Please don't hesitate to reach out if you ever need anything else.\n\nBest,\nSupport Team"
+  },
+  {
+    "id": "EM-009",
+    "category": "shipping_delay",
+    "tone": "polite",
+    "customer_name": "Carlos Vidal",
+    "subject": "Order ORD-99593 hasn't arrived",
+    "body": "Hi there, My smart thermostat (order ORD-99593) was supposed to arrive by June 12 and it's now 14 days late. Thanks so much!",
+    "key_points": [
+      "acknowledge the delay",
+      "reference order ORD-99593",
+      "provide updated delivery estimate",
+      "apologize for inconvenience"
+    ],
+    "gold_reply": "Hi Carlos Vidal,\n\nI'm sorry for the delay with order ORD-99593 - that's not the experience we want for you. I've checked with our courier and your smart thermostat is now expected within 2-3 business days. I've also added a small credit to your account for the inconvenience.\n\nThanks for your patience,\nSupport Team"
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "EM-037",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-039",
+      "EM-038"
+    ],
+    "generated_reply": "Hi Noah,\n\nThanks for reaching out. The sync issue you\u2019re seeing since June\u202f12 is often caused by a recent firmware or app update. Please try unpairing the thermostat and then re\u2011pairing it via Settings\u202f>\u202fDevices in the app. If the problem persists after that, let me know and I\u2019ll open a support ticket with our hardware team for a deeper look.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.911
+  },
+  {
+    "id": "EM-002",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-001",
+      "EM-006"
+    ],
+    "generated_reply": "Hi Carlos,\n\nI\u2019m sorry this has been frustrating. I\u2019ve located order\u202fORD\u201187397 for the wireless keyboard (SKU\u20112291) purchased on June\u202f12 and processed a refund of\u202f$89.00 to your original payment method. You should see the credit within 5\u20117 business days. If it doesn\u2019t appear in that window or you have any other questions, just let me know and I\u2019ll investigate right away.\n\nThanks for your patience.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.075
+  },
+  {
+    "id": "EM-041",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-046",
+      "EM-037"
+    ],
+    "generated_reply": "Hi Daniel,\n\nThanks for reaching out. The sync issue often appears after an app update. Please try the following:\n\n1. Open the app \u2192 Settings \u2192 Devices.  \n2. Unpair the USB\u2011C dock.  \n3. Re\u2011pair it by selecting \u201cAdd Device\u201d and following the on\u2011screen prompts.\n\nIf the dock still won\u2019t sync after June\u202f12, let me know and I\u2019ll open a support ticket with our hardware team.  \n\nFeel free to reply with any screenshots or error messages you see\u2014happy to help further.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.89
+  },
+  {
+    "id": "EM-006",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-001",
+      "EM-002"
+    ],
+    "generated_reply": "Hi Noah,\n\nThanks for reaching out. I\u2019ve confirmed order\u202fORD\u201159615 for the wireless keyboard (SKU\u20112291) purchased on July\u202f3 and processed a refund of\u202f$19.99 to your original payment method. You should see the credit within 5\u20117 business days.\n\nLet me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.853
+  },
+  {
+    "id": "EM-046",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-041",
+      "EM-043"
+    ],
+    "generated_reply": "Hi Wei,\n\nThanks for reaching out! Our USB\u2011C Dock is designed for teams that need reliable, high\u2011speed connectivity. It supports dual 4K displays, 100W power delivery, and USB\u20113.0/USB\u2011C ports for peripherals\u2014all on a single cable. It\u2019s compatible with Windows, macOS, and Chrome OS, and works out\u2011of\u2011the\u2011box with our app for easy device management.\n\nIf your team uses multiple monitors, frequent device swapping, or needs a clean desk setup, the dock should fit well. Let me know if you\u2019d like a quick demo or more detailed specs, and I\u2019ll arrange it.\n\nHappy to help further\u2014just reply or call us at 1\u2011800\u2011555\u20111234.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.937
+  },
+  {
+    "id": "EM-053",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-049",
+      "EM-048"
+    ],
+    "generated_reply": "Hi Amara,\n\nThank you for the feedback! I\u2019m glad the smart thermostat is working well after the July\u202f1 setup. If you need any tweaks or have questions, just let me know\u2014happy to hop on a quick call or send the next steps. Your urgency is noted; we\u2019re on standby to support you promptly.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.172
+  },
+  {
+    "id": "EM-015",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-018",
+      "EM-016"
+    ],
+    "generated_reply": "Hi Mei,\n\nThanks for reaching out. I\u2019ve checked the $49.99 charge dated July\u202f3 and can confirm it\u2019s for the renewal of your Fitness Tracker subscription. I\u2019ve attached the invoice for your records.\n\nIf you\u2019d like to cancel or switch to a different plan, just let me know and I\u2019ll handle it right away. Otherwise, the subscription will continue as usual.\n\nPlease let me know how you\u2019d like to proceed or if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.105
+  },
+  {
+    "id": "EM-012",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-011",
+      "EM-010"
+    ],
+    "generated_reply": "Hi Aiden,\n\nI\u2019m sorry your fitness tracker (order\u202fORD\u201128726) hasn\u2019t arrived yet. I\u2019ve checked with the courier and it\u2019s now expected to be delivered within the next 2\u20133 business days. As a token of apology, I\u2019ve added a small credit to your account.\n\nThank you for your patience\u2014please let me know if it arrives later than expected or if there\u2019s anything else I can help with.\n\nBest,\nSupport Team",
+    "latency_sec": 0.858
+  },
+  {
+    "id": "EM-010",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-011",
+      "EM-008"
+    ],
+    "generated_reply": "Hi Wei,\n\nI\u2019m sorry the fitness tracker from order\u202fORD\u201159735 hasn\u2019t arrived yet. I\u2019ve checked with our courier and it\u2019s now expected to be delivered within the next 2\u20133 business days. As a thank\u2011you for your patience, I\u2019ve added a small credit to your account.\n\nPlease let me know if you need anything else.\n\nThanks for your understanding,  \nSupport Team",
+    "latency_sec": 0.791
+  },
+  {
+    "id": "EM-022",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-024",
+      "EM-023"
+    ],
+    "generated_reply": "Hi Fatima,\n\nI\u2019m sorry you\u2019re still locked out. I\u2019ve just triggered a new password\u2011reset email to the address on file. Please check your inbox, spam, and junk folders. If you don\u2019t see it within the next 15 minutes, reply here and I\u2019ll reset the password manually for you.\n\nThanks for your patience.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.786
+  },
+  {
+    "id": "EM-004",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-003",
+      "EM-005"
+    ],
+    "generated_reply": "Hi Priya,\n\nThank you for reaching out. I\u2019m sorry the headphones didn\u2019t meet your needs. I\u2019ve confirmed order\u202fORD\u201165392 and processed a refund of\u202f$49.99 to your original payment method. You should see the credit within 5\u20117 business days.\n\nLet me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.787
+  },
+  {
+    "id": "EM-001",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-002",
+      "EM-006"
+    ],
+    "generated_reply": "Hi Carlos,\n\nThanks for reaching out. I\u2019ve confirmed order\u202fORD\u201113278 for the wireless keyboard (SKU\u20112291) and processed a refund of\u202f$199.00 to your original payment method. You should see the credit reflected within 5\u20117 business days.\n\nLet me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 2.466
+  },
+  {
+    "id": "EM-020",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-021",
+      "EM-019"
+    ],
+    "generated_reply": "Hi Wei,\n\nSorry for the trouble logging in. I\u2019ve just triggered a password\u2011reset email to the address on file. Please check your inbox and spam/junk folders. If it still doesn\u2019t arrive within the next 15 minutes, reply here and I\u2019ll reset the password directly from our side.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.656
+  },
+  {
+    "id": "EM-023",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-022",
+      "EM-024"
+    ],
+    "generated_reply": "Hi Priya,\n\nI\u2019m sorry you\u2019re stuck\u2014let\u2019s get this sorted quickly. I\u2019ve just triggered a new password\u2011reset email to the address on file. Please check your inbox, spam, and junk folders. If you still don\u2019t see it within the next 15 minutes, reply to this message and I\u2019ll reset your password manually.\n\nThanks for your patience, and let me know if anything else comes up.\n\nBest,  \nSupport Team",
+    "latency_sec": 5.182
+  },
+  {
+    "id": "EM-058",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-026",
+      "EM-057"
+    ],
+    "generated_reply": "Hi Fatima,\n\nThanks for reaching out and for the urgent feedback. I\u2019ve logged your request for enhanced reporting/export options on the fitness tracker with our product team. While I can\u2019t give a specific timeline right now, we\u2019re prioritizing this feature for an upcoming release and will keep you updated on progress.\n\nIf you have any more details or questions in the meantime, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.896
+  },
+  {
+    "id": "EM-059",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-046",
+      "EM-041"
+    ],
+    "generated_reply": "Hi Amara,\n\nI\u2019m sorry to hear how frustrating this has been. I\u2019ve forwarded your feedback about enhanced reporting/export options for the USB\u2011C dock to our product team. In the meantime, you can use the built\u2011in export feature under\u202fDock\u202f>\u202fReports to pull CSV data, or let me know if you need a custom format and I\u2019ll see what we can do.\n\nPlease keep me posted on any specific data points you\u2019re missing, and I\u2019ll keep you updated on the roadmap.\n\nThanks for your patience\u2014happy to help further.\n\nBest,  \nSupport Team",
+    "latency_sec": 4.433
+  },
+  {
+    "id": "EM-027",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-029",
+      "EM-057"
+    ],
+    "generated_reply": "Hi Daniel,\n\nI\u2019m sorry to hear that the annual license from order\u202fORD\u201135112 arrived damaged and isn\u2019t working. I\u2019ve already queued a free replacement for you\u2014no return is needed. It should ship within the next 24\u202fhours, and you\u2019ll receive a tracking number once it\u2019s on its way.\n\nPlease let me know if the new license works or if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.811
+  },
+  {
+    "id": "EM-014",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-018",
+      "EM-013"
+    ],
+    "generated_reply": "Hi Daniel,\n\nThanks for reaching out. I understand how unexpected charges can be frustrating. I\u2019ve reviewed your account and the $24.50 charge on July\u202f1 corresponds to the renewal of your noise\u2011cancelling headphones subscription. I\u2019ve attached the invoice for your records. If you\u2019d like to cancel or change the subscription, let me know and I\u2019ll take care of it right away. Please let me know if there\u2019s anything else I can do.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.743
+  },
+  {
+    "id": "EM-026",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-025",
+      "EM-028"
+    ],
+    "generated_reply": "Hi Aiden,\n\nI\u2019m really sorry the fitness tracker from order\u202fORD\u201117100 arrived damaged \u2013 I understand how urgent this is. I\u2019ve arranged a free replacement for you and you don\u2019t need to return the faulty unit. It will ship within the next 24\u202fhours and you\u2019ll receive a tracking number shortly.\n\nIf you have any other questions or need further assistance, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.276
+  },
+  {
+    "id": "EM-007",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-012",
+      "EM-002"
+    ],
+    "generated_reply": "Hi Amara,\n\nI\u2019m really sorry the wireless keyboard (SKU\u20112291) from order\u202fORD\u201116006 hasn\u2019t arrived yet. I\u2019ve checked with our courier and the package is currently in transit; it\u2019s expected to reach you within the next 2\u20133 business days. To make up for the delay, I\u2019ve added a $5 credit to your account. Please let me know if you don\u2019t receive it by then, and I\u2019ll investigate further.\n\nThanks for your patience, and I\u2019m here if you need anything else.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.41
+  },
+  {
+    "id": "EM-024",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-022",
+      "EM-023"
+    ],
+    "generated_reply": "Hi Noah,\n\nSorry you\u2019re stuck\u2014let\u2019s get you back in. I\u2019ve just triggered a new password\u2011reset email to the address on file. Please check your inbox, spam, and junk folders. If it still doesn\u2019t show up within the next 15 minutes, reply here and I\u2019ll reset the password manually from our side.\n\nThanks for your patience.\n\nBest,  \nSupport Team",
+    "latency_sec": 8.946
+  },
+  {
+    "id": "EM-013",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-014",
+      "EM-016"
+    ],
+    "generated_reply": "Hi Mei Tanaka,\n\nThanks for reaching out. I\u2019ve checked the $24.50 charge on June\u202f20 and it\u2019s for the renewal of your USB\u2011C dock subscription. I\u2019ve attached the invoice for your records. If you\u2019d like to cancel or adjust the plan, just let me know and I\u2019ll take care of it right away.\n\nPlease let me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.26
+  },
+  {
+    "id": "EM-057",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-056",
+      "EM-060"
+    ],
+    "generated_reply": "Hi Daniel,\n\nThanks for the suggestion! Better reporting/export for the annual license is valuable feedback. I\u2019ve logged this with our product team for consideration in an upcoming release. I can\u2019t promise a specific timeline yet, but I\u2019ll keep you posted on any updates.\n\nLet me know if there\u2019s anything else you\u2019d like to discuss.\n\nBest,\nSupport Team",
+    "latency_sec": 6.151
+  },
+  {
+    "id": "EM-025",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-026",
+      "EM-028"
+    ],
+    "generated_reply": "Hi Fatima,\n\nI\u2019m really sorry the fitness tracker from order\u202fORD\u201163354 arrived damaged. I\u2019ve arranged a free replacement for you\u2014no return is needed. It will ship within the next 24\u202fhours and you\u2019ll receive a tracking number once it\u2019s on its way.\n\nIf you have any questions or need further assistance, just let us know.\n\nBest,  \nSupport Team",
+    "latency_sec": 2.847
+  },
+  {
+    "id": "EM-048",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-044",
+      "EM-053"
+    ],
+    "generated_reply": "Hi Sofia,\n\nThanks for reaching out! The smart thermostat is designed for teams that need reliable, easy\u2011to\u2011install climate control. It supports up to 50 devices per network, offers real\u2011time energy monitoring, and integrates with most building\u2011automation systems. If your team values quick setup, remote control, and detailed usage analytics, it should fit well.\n\nCould you share a bit about your team size and any specific integration needs? That\u2019ll help us confirm it\u2019s the right match. Let me know, and we can schedule a quick call or send detailed specs\u2014whichever works best for you.\n\nLooking forward to helping you get it up and running fast.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.468
+  },
+  {
+    "id": "EM-003",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-004",
+      "EM-001"
+    ],
+    "generated_reply": "Hi Noah,\n\nThank you for reaching out. I\u2019m sorry to hear you\u2019re canceling the Pro Plan. I\u2019ve located order\u202fORD\u201183563 and processed a refund of\u202f$24.50 to the original payment method. You should see the credit within 5\u20117 business days.\n\nIf you have any other questions or need further assistance, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.907
+  },
+  {
+    "id": "EM-035",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-040",
+      "EM-034"
+    ],
+    "generated_reply": "Hi Carlos,\n\nYour standing\u2011desk subscription will be cancelled effective immediately. You\u2019ll no longer be charged, and you can keep the desk for as long as you like. If you\u2019d like a confirmation email or have any questions about the process, just let us know.\n\nFeel free to reach out if there\u2019s anything else we can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 0.559
+  },
+  {
+    "id": "EM-038",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-039",
+      "EM-037"
+    ],
+    "generated_reply": "Hi Grace,\n\nThanks for reaching out. A sync hiccup after July\u202f3 is usually due to a recent app update. Please try unpairing and then re\u2011pairing your thermostat via Settings\u202f>\u202fDevices. If the issue persists after that, let me know and I\u2019ll forward it to our hardware team for deeper investigation.\n\nLet me know how it goes or if you need any further help.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.364
+  },
+  {
+    "id": "EM-044",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-048",
+      "EM-053"
+    ],
+    "generated_reply": "Hi Priya,\n\nThanks for reaching out! The Smart Thermostat is designed for teams that want reliable, energy\u2011saving control with minimal setup. Key features include:\n\n-\u202fRemote & app control for any device  \n-\u202fSmart scheduling that learns usage patterns  \n-\u202fIntegration with major HVAC systems and home\u2011automation platforms  \n-\u202fReal\u2011time energy\u2011usage dashboards for team reporting  \n\nIf your team is looking to reduce energy costs, streamline maintenance, or simply have a single point of control, it\u2019s a strong fit. Let me know your team size or any specific requirements, and I can share a quick demo or set up a brief call to dive deeper.\n\nHappy to help further!\n\nBest,  \nSupport Team",
+    "latency_sec": 2.456
+  },
+  {
+    "id": "EM-060",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-043",
+      "EM-054"
+    ],
+    "generated_reply": "Hi Fatima,\n\nThanks for reaching out and for the feedback! We\u2019re always looking to improve the headphones\u2019 reporting and export capabilities. I\u2019ve forwarded your suggestion to our product team and will keep you posted on any updates or new features that address this.\n\nIf you have any specific use\u2011case details or screenshots that illustrate what you\u2019d like to see, feel free to share them\u2014more context helps us prioritize.\n\nLet me know if there\u2019s anything else I can help with in the meantime.\n\nBest,  \nSupport Team",
+    "latency_sec": 4.966
+  },
+  {
+    "id": "EM-008",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-009",
+      "EM-010"
+    ],
+    "generated_reply": "Hi Aiden Kim,\n\nI\u2019m sorry your smart thermostat (order\u202fORD\u201169429) is running late. I\u2019ve checked with our courier and the package is now expected to arrive within the next 2\u20113 business days. As a token of apology, we\u2019ve added a small credit to your account for the inconvenience.\n\nPlease let me know if you need anything else or if the delivery doesn\u2019t arrive on schedule.\n\nThanks for your patience,  \nSupport Team",
+    "latency_sec": 4.104
+  },
+  {
+    "id": "EM-019",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-021",
+      "EM-020"
+    ],
+    "generated_reply": "Hi Fatima,\n\nI\u2019m sorry you\u2019re stuck\u2014let\u2019s get you back in today. I\u2019ve just triggered a new password\u2011reset email to the address on file. Please check your inbox and spam/junk folders first. If you don\u2019t see it within the next 15 minutes, reply here and I\u2019ll reset the password manually from our side.\n\nThanks for your patience. Let me know if you\u2019re still having trouble.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.645
+  },
+  {
+    "id": "EM-005",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-004",
+      "EM-001"
+    ],
+    "generated_reply": "Hi Daniel,\n\nThanks for reaching out. I\u2019ve confirmed order\u202fORD\u201122676 for the USB\u2011C dock and processed a refund of\u202f$49.99 to your original payment method. You should see the credit reflected in your account within 5\u20117 business days.\n\nIf you have any other questions or need further assistance, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.596
+  },
+  {
+    "id": "EM-042",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-028",
+      "EM-039"
+    ],
+    "generated_reply": "Hi Wei,\n\nI\u2019m really sorry you\u2019re having trouble syncing your tracker since July\u202f1. Let\u2019s try a quick fix first:\n\n1. Open the app \u2192 Settings \u2192 Devices, unpair the tracker.  \n2. Restart your phone.  \n3. Re\u2011pair the tracker (follow the on\u2011screen prompts).  \n4. Ensure the app and phone OS are up to date.\n\nIf the tracker still won\u2019t sync, let me know right away and I\u2019ll arrange a replacement or a deeper investigation.\n\nThanks for your patience\u2014let\u2019s get this sorted ASAP.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.748
+  },
+  {
+    "id": "EM-054",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-050",
+      "EM-043"
+    ],
+    "generated_reply": "Hi Noah,\n\nThanks for the feedback! We\u2019re thrilled the noise\u2011cancelling headphones are performing well after the July\u202f1 setup. If there\u2019s anything specific you\u2019d like to understand\u2014battery life, connectivity options, or advanced features\u2014just let us know. We\u2019re happy to dive deeper or schedule a quick call to walk you through it.\n\nLooking forward to hearing from you.\n\nBest,  \nSupport Team",
+    "latency_sec": 4.948
+  },
+  {
+    "id": "EM-050",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-054",
+      "EM-043"
+    ],
+    "generated_reply": "Hi Liam,\n\nThank you for the quick feedback! We\u2019re thrilled the noise\u2011cancelling headphones are working well and that the June\u202f12 setup helped. We understand time is critical\u2014if there\u2019s anything else you need or any follow\u2011up questions, just let us know and we\u2019ll prioritize it.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.238
+  },
+  {
+    "id": "EM-032",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-034",
+      "EM-036"
+    ],
+    "generated_reply": "Hi Priya,\n\nThanks for reaching out. Your Pro Plan subscription has been cancelled effective immediately. You won\u2019t be charged again and will retain access until the end of the current billing period. If you need anything else or have questions, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.737
+  },
+  {
+    "id": "EM-056",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-057",
+      "EM-055"
+    ],
+    "generated_reply": "Hi Grace,\n\nThanks for reaching out. I understand you\u2019d like better reporting/export options for the annual license. I\u2019ve forwarded your suggestion to our product team for review. While I can\u2019t give a specific timeline, we\u2019ll keep you posted on any updates. In the meantime, let me know if you\u2019d like help navigating the current reporting features or a quick walkthrough.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.557
+  },
+  {
+    "id": "EM-018",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-015",
+      "EM-016"
+    ],
+    "generated_reply": "Hi Wei,\n\nThanks for reaching out. I\u2019ve reviewed the $49.99 charge on July\u202f1 and can confirm it\u2019s the renewal of your Pro Plan subscription. I\u2019ve attached the invoice for your records. If you\u2019d like to cancel or adjust your plan, just let me know and I\u2019ll take care of it right away.\n\nPlease let me know if there\u2019s anything else I can do for you.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.856
+  },
+  {
+    "id": "EM-016",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-015",
+      "EM-018"
+    ],
+    "generated_reply": "Hi Carlos,\n\nThanks for reaching out. I\u2019ve looked into the $49.99 charge on July\u202f1 and can confirm it corresponds to the renewal of your standing desk subscription. I\u2019ve attached the invoice for your records. If you\u2019d like to cancel or adjust the plan, just let me know and I\u2019ll help you through it today.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.414
+  },
+  {
+    "id": "EM-017",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-016",
+      "EM-015"
+    ],
+    "generated_reply": "Hi Noah,\n\nThanks for reaching out. I\u2019ve checked the $19.99 charge on June\u202f28 and it was for the renewal of your noise\u2011cancelling headphones subscription. I\u2019ve attached the invoice for your records. If you\u2019d like to cancel or modify the plan, just let me know and I\u2019ll handle it right away.\n\nLet me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 1.931
+  },
+  {
+    "id": "EM-045",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-047",
+      "EM-033"
+    ],
+    "generated_reply": "Hi Carlos,\n\nThanks for reaching out! The wireless keyboard (SKU\u20112291) is designed for team use with a few key strengths:\n\n- **Ergonomic, low\u2011profile keys** for long\u2011term comfort  \n- **Bluetooth\u202f5.0 + USB\u2011dongle** dual\u2011mode, so you can pair with laptops, tablets, or desktops  \n- **Up to 12\u202fmonths of battery life** on a single charge (replaceable battery)  \n- **Multi\u2011device pairing** \u2013 switch between two devices with a single button  \n- **Durable build** and spill\u2011resistant keycaps, ideal for busy office environments  \n\nIt\u2019s a great fit for teams that need a reliable, plug\u2011and\u2011play keyboard across multiple devices. If you\u2019d like a quick demo or the full spec sheet, just let me know and I\u2019ll send it over.\n\nHappy to help further!\n\nBest,  \nSupport Team",
+    "latency_sec": 2.614
+  },
+  {
+    "id": "EM-031",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-057",
+      "EM-036"
+    ],
+    "generated_reply": "Hi Wei,\n\nI\u2019m sorry you\u2019re experiencing frustration. Your annual license has been cancelled effective today. You won\u2019t be charged again, and you\u2019ll retain full access until the end of the current billing period. If you\u2019d like to share what led to this decision, it would help us improve.\n\nLet me know if there\u2019s anything else I can do for you.\n\nBest,  \nSupport Team",
+    "latency_sec": 4.619
+  },
+  {
+    "id": "EM-011",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-010",
+      "EM-012"
+    ],
+    "generated_reply": "Hi Priya,\n\nI\u2019m sorry your standing desk (ORD\u201162581) is still pending. I\u2019ve spoken with the courier and they expect delivery within the next 2\u20113 business days. As a token of apology, we\u2019ve added a small credit to your account. Please let me know if you\u2019d prefer a replacement or a refund instead. Otherwise, you should receive the desk shortly.\n\nThanks for your patience,  \nSupport Team",
+    "latency_sec": 3.623
+  },
+  {
+    "id": "EM-051",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-045",
+      "EM-033"
+    ],
+    "generated_reply": "Hi Aiden,\n\nThank you for the feedback! I\u2019m glad to hear the wireless keyboard (SKU\u20112291) is working well after the June\u202f20 setup support. If there\u2019s still a lingering issue you\u2019d like us to address, please let me know the details and I\u2019ll prioritize it. We\u2019re committed to ensuring a smooth experience, so I\u2019ll personally follow up within 24\u202fhours with an update.\n\nLet me know if there\u2019s anything else I can do.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.865
+  },
+  {
+    "id": "EM-055",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-056",
+      "EM-039"
+    ],
+    "generated_reply": "Hi Liam,\n\nThanks for reaching out. Better reporting/export for the smart thermostat is a great idea. I've added your suggestion to our product backlog and forwarded it to the engineering team. We don\u2019t have a release date yet, but I\u2019ll keep you posted on any progress. If you have any other ideas or questions, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 9.203
+  },
+  {
+    "id": "EM-028",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-026",
+      "EM-025"
+    ],
+    "generated_reply": "Hi Liam,\n\nI\u2019m really sorry you received a damaged fitness tracker from order\u202fORD\u201142742 \u2013 that\u2019s unacceptable. I\u2019ve arranged a free replacement for you; you don\u2019t need to send the faulty unit back. It should ship within the next 24\u202fhours and you\u2019ll get a tracking number once it\u2019s on the way.\n\nIf you have any other questions or need further assistance, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 5.839
+  },
+  {
+    "id": "EM-033",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-045",
+      "EM-047"
+    ],
+    "generated_reply": "Hi Wei,\n\nI\u2019m sorry to hear you\u2019re frustrated. We\u2019ll cancel the wireless keyboard (SKU\u20112291) for you right away. Could you please share the order number or any purchase reference so we can locate the transaction quickly? Once we have that, we\u2019ll process the cancellation and confirm it with you. If you\u2019d like a refund or have any other questions, just let us know.\n\nThanks for your patience\u2014looking forward to resolving this for you.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.286
+  },
+  {
+    "id": "EM-047",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-045",
+      "EM-033"
+    ],
+    "generated_reply": "Hi Amara,\n\nThanks for reaching out! The wireless keyboard (SKU\u20112291) is a compact, low\u2011latency model designed for collaborative work. It offers Bluetooth\u202f5.0 connectivity, a spill\u2011resistant keycap set, and up to 12\u202fhours of battery life on a single charge. It works seamlessly with Windows, macOS, and Chrome\u202fOS, and includes a detachable USB\u2011C cradle for wired use if needed. Teams often appreciate the quiet typing and optional programmable macro keys for workflow automation.\n\nIf you\u2019d like a quick demo or a comparison with our other models, just let me know\u2014I\u2019m happy to schedule a call or send a PDF spec sheet.\n\nBest,  \nSupport Team",
+    "latency_sec": 4.799
+  },
+  {
+    "id": "EM-040",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-035",
+      "EM-037"
+    ],
+    "generated_reply": "Hi Amara,\n\nI\u2019m sorry to hear your standing desk stopped syncing on June\u202f28. Let\u2019s get it back online quickly.\n\n1. Ensure the desk\u2019s Wi\u2011Fi module is connected to the same network as your phone.  \n2. Open the app, go to\u202fSettings\u202f>\u202fDevices, tap your desk, and select\u202f\u201cReconnect.\u201d  \n3. If that doesn\u2019t work, power\u2011cycle the desk (unplug for 10\u202fs, plug back in) and then re\u2011pair it from the app.\n\nIf the desk still won\u2019t sync, please reply with a screenshot of any error message or let me know the desk\u2019s model number, and I\u2019ll open a priority ticket for you.\n\nThanks for your patience \u2013 we\u2019ll get this fixed ASAP.\n\nBest,  \nSupport Team",
+    "latency_sec": 6.329
+  },
+  {
+    "id": "EM-029",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-027",
+      "EM-057"
+    ],
+    "generated_reply": "Hi Daniel,\n\nI\u2019m sorry to hear that the annual license from order ORD-31798 arrived damaged and isn\u2019t working. I\u2019ve arranged a free replacement for you\u2014no return needed. It should ship within the next 24\u202fhours, and you\u2019ll receive a tracking number once it\u2019s on its way.\n\nIf you have any other questions or need further assistance, just let me know.\n\nBest,  \nSupport Team",
+    "latency_sec": 8.603
+  },
+  {
+    "id": "EM-049",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-053",
+      "EM-054"
+    ],
+    "generated_reply": "Hi Daniel,\n\nThanks for reaching out! I\u2019m glad to hear the smart thermostat is working well after the July\u202f3 setup. Our team logged the installation on that date, and everything should be running smoothly. If you notice any hiccups or have questions about advanced settings, just let us know. We\u2019re happy to help you get the most out of your device.\n\nFeel free to reply or call us at any time.\n\nBest,  \nSupport Team",
+    "latency_sec": 7.372
+  },
+  {
+    "id": "EM-021",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-020",
+      "EM-019"
+    ],
+    "generated_reply": "Hi Amara,\n\nI\u2019m sorry you\u2019re still locked out. I\u2019ve just triggered a new password\u2011reset link to the email on file. Please check your inbox and spam/junk folders. If you don\u2019t see it within the next 15 minutes, reply here and I\u2019ll reset the password for you directly.\n\nThanks for your patience\u2014let me know if this resolves the issue.\n\nBest,  \nSupport Team",
+    "latency_sec": 5.394
+  },
+  {
+    "id": "EM-039",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-037",
+      "EM-038"
+    ],
+    "generated_reply": "Hi Wei,\n\nThanks for reaching out. This usually happens after an app update. Try unpairing and re\u2011pairing your thermostat from **Settings\u202f>\u202fDevices**. If it still isn\u2019t syncing after July\u202f3, reply here and I\u2019ll involve our hardware team to dig deeper.\n\nBest,  \nSupport Team",
+    "latency_sec": 2.331
+  },
+  {
+    "id": "EM-036",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-032",
+      "EM-034"
+    ],
+    "generated_reply": "Hi Daniel,\n\nYour Pro Plan subscription has been cancelled effective immediately. You won\u2019t be charged again, and you\u2019ll retain access until the end of the current billing period. If you\u2019d like to share what prompted this decision, we\u2019d appreciate the feedback\u2014it helps us improve.\n\nLet me know if there\u2019s anything else I can do for you.\n\nBest,  \nSupport Team",
+    "latency_sec": 3.404
+  },
+  {
+    "id": "EM-034",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-032",
+      "EM-036"
+    ],
+    "generated_reply": "Hi Mei,\n\nYour Pro Plan subscription has been cancelled effective today. You won\u2019t be charged again, and you\u2019ll retain access until the end of the current billing period. If you\u2019d like to share why you\u2019re leaving, it helps us improve.\n\nLet me know if there\u2019s anything else I can help with.\n\nBest,  \nSupport Team",
+    "latency_sec": 2.989
+  },
+  {
+    "id": "EM-043",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-054",
+      "EM-060"
+    ],
+    "generated_reply": "Hi Amara,\n\nThanks for reaching out! Our noise\u2011cancelling headphones are designed to keep distractions at bay with industry\u2011leading ANC, up to 30\u202fhours of battery life, and a comfortable, lightweight build\u2014great for long video calls, collaborative work, or quiet focus sessions. They come with a multi\u2011device pairing feature, a built\u2011in mic for clear voice pickup, and a companion app that lets you tweak sound profiles and view usage stats.\n\nIf your team needs to stay connected in noisy environments or wants a reliable headset for remote collaboration, these headphones should fit well. Let me know if you\u2019d like a quick demo, a trial unit, or more details on pricing tiers.\n\nHappy to help further!\n\nBest,  \nSupport Team",
+    "latency_sec": 3.192
+  },
+  {
+    "id": "EM-030",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-046",
+      "EM-041"
+    ],
+    "generated_reply": "Hi Wei,\n\nI\u2019m sorry the USB\u2011C dock from order\u202fORD\u201110282 arrived damaged. Please send us a photo of the damage and the dock\u2019s serial number (if visible). Once we receive that, we\u2019ll issue a replacement or refund at no extra cost. If you prefer, we can arrange a return pickup for the faulty unit. Let me know which option works best for you, and I\u2019ll take care of the rest.\n\nThanks for letting us know\u2014looking forward to resolving this quickly.\n\nBest,  \nSupport Team",
+    "latency_sec": 5.008
+  },
+  {
+    "id": "EM-052",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-056",
+      "EM-049"
+    ],
+    "generated_reply": "Hi Priya,\n\nThank you for the kind words! I\u2019m glad the annual license is working well for you and that our team could help with the setup on June\u202f12. If there\u2019s anything you\u2019re unsure about or if you\u2019d like a quick walkthrough of any features, just let me know and we\u2019ll set it up for you.\n\nFeel free to reach out anytime\u2014happy to help!\n\nBest,  \nSupport Team",
+    "latency_sec": 4.942
+  },
+  {
+    "id": "EM-009",
+    "mode": "groq",
+    "grounding": "fewshot",
+    "example_ids": [
+      "EM-008",
+      "EM-011"
+    ],
+    "generated_reply": "Hi Carlos,\n\nI\u2019m really sorry your smart thermostat (ORD\u201199593) is still missing. I\u2019ve checked with our courier and the package is now expected to arrive within the next 2\u20133 business days. As a gesture for the delay, we\u2019ve added a small credit to your account. If you don\u2019t receive it by then, or if you have any other questions, just let us know and we\u2019ll investigate further.\n\nThank you for your patience.\n\nSupport Team",
+    "latency_sec": 5.073
+  }
+]

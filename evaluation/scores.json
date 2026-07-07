@@ -1,0 +1,934 @@
+{
+  "per_response": [
+    {
+      "id": "EM-037",
+      "category": "technical_support",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.439,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 68.4
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear troubleshooting step, offers escalation, and does so in a polite, professional tone."
+    },
+    {
+      "id": "EM-002",
+      "category": "refund_request",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.53,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 90.6
+      },
+      "judge_reason": "The reply accurately addresses all required points with an empathetic, clear, and concise tone."
+    },
+    {
+      "id": "EM-041",
+      "category": "technical_support",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.34,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 66.4
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear troubleshooting step, and offers escalation, with an appropriate, empathetic tone."
+    },
+    {
+      "id": "EM-006",
+      "category": "refund_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.784,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 91.9
+      },
+      "judge_reason": "The reply accurately addresses all required points with a polite, clear, and concise tone."
+    },
+    {
+      "id": "EM-046",
+      "category": "general_inquiry",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.219,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 68.1
+      },
+      "judge_reason": "The reply accurately answers the query, offers further assistance, uses a friendly tone, and is clear and well\u2011written."
+    },
+    {
+      "id": "EM-053",
+      "category": "positive_feedback",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.157,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 47.6
+      },
+      "judge_reason": "Meets all requirements, accurate, complete, empathetic, and well-written."
+    },
+    {
+      "id": "EM-015",
+      "category": "billing_issue",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.479,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 0.625,
+        "overall": 67.8
+      },
+      "judge_reason": "Accurately mentions charge and date but lacks a clear apology and explicit error\u2011resolution options like a refund, making it less complete and empathetic."
+    },
+    {
+      "id": "EM-012",
+      "category": "shipping_delay",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.25,
+        "relevance": 0.608,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 73.4
+      },
+      "judge_reason": "The reply acknowledges the delay, references the order, gives a new delivery estimate, apologizes, and does so in an empathetic, clear, professional manner."
+    },
+    {
+      "id": "EM-010",
+      "category": "shipping_delay",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.25,
+        "relevance": 0.674,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 74.7
+      },
+      "judge_reason": "The reply accurately addresses all required points, is empathetic and clear, and maintains a professional tone."
+    },
+    {
+      "id": "EM-022",
+      "category": "account_access",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.67,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 68.4
+      },
+      "judge_reason": "The reply acknowledges the lockout, gives a clear next step, includes a 15\u2011minute timeframe, and is empathetic and well\u2011written."
+    },
+    {
+      "id": "EM-004",
+      "category": "refund_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.76,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 95.2
+      },
+      "judge_reason": "The reply accurately covers all required points with an empathetic, clear, and professional tone."
+    },
+    {
+      "id": "EM-001",
+      "category": "refund_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.822,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 92.7
+      },
+      "judge_reason": "The reply accurately addresses all required points with a polite, clear, and concise tone."
+    },
+    {
+      "id": "EM-020",
+      "category": "account_access",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.839,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 71.8
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear next step, includes a specific timeframe, and is empathetic and well\u2011written."
+    },
+    {
+      "id": "EM-023",
+      "category": "account_access",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.584,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 66.7
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear next step, includes a timeframe, and is empathetic and well\u2011written."
+    },
+    {
+      "id": "EM-058",
+      "category": "feature_request",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.667,
+        "relevance": 0.42,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 69.6
+      },
+      "judge_reason": "The reply acknowledges the request, thanks the customer, sets realistic roadmap expectations, and does so in an empathetic, clear, professional tone."
+    },
+    {
+      "id": "EM-059",
+      "category": "feature_request",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.667,
+        "relevance": 0.254,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.75,
+        "overall": 69.3
+      },
+      "judge_reason": "The reply acknowledges the request and mentions the roadmap, but it invents a non\u2011existent export feature and doesn't explicitly thank the customer for their feedback."
+    },
+    {
+      "id": "EM-027",
+      "category": "product_defect",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.75,
+        "relevance": 0.612,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 82.2
+      },
+      "judge_reason": "Does not mention refund option, only offers replacement."
+    },
+    {
+      "id": "EM-014",
+      "category": "billing_issue",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.5,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 86.3
+      },
+      "judge_reason": "Provides required info but may invent a subscription explanation not confirmed by the customer."
+    },
+    {
+      "id": "EM-026",
+      "category": "product_defect",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.75,
+        "relevance": 0.629,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 82.6
+      },
+      "judge_reason": "The reply apologizes, references the order, offers a replacement and next steps, but omits the option of a refund."
+    },
+    {
+      "id": "EM-007",
+      "category": "shipping_delay",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.597,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 79.4
+      },
+      "judge_reason": "Meets all required points with an empathetic, clear, and professional response."
+    },
+    {
+      "id": "EM-024",
+      "category": "account_access",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.7,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 69.0
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear next step, includes a timeframe, and uses an empathetic, professional tone."
+    },
+    {
+      "id": "EM-013",
+      "category": "billing_issue",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.606,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 0.688,
+        "overall": 72.3
+      },
+      "judge_reason": "The reply assumes a subscription renewal without evidence, potentially providing incorrect information."
+    },
+    {
+      "id": "EM-057",
+      "category": "feature_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.684,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 73.3
+      },
+      "judge_reason": "The reply acknowledges the request, sets roadmap expectations, thanks the customer, and does so in a friendly, professional manner."
+    },
+    {
+      "id": "EM-025",
+      "category": "product_defect",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.75,
+        "relevance": 0.596,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 81.9
+      },
+      "judge_reason": "It omits offering a refund as an alternative, so it\u2019s not fully complete."
+    },
+    {
+      "id": "EM-048",
+      "category": "general_inquiry",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.217,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 61.3
+      },
+      "judge_reason": "The reply directly answers the thermostat query, offers further assistance, uses an empathetic tone, and is clear and well\u2011written."
+    },
+    {
+      "id": "EM-003",
+      "category": "refund_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.611,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 92.2
+      },
+      "judge_reason": "The reply accurately addresses all required points with a courteous, clear, and professional tone."
+    },
+    {
+      "id": "EM-035",
+      "category": "cancellation_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.667,
+        "relevance": 0.377,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.562,
+        "overall": 62.3
+      },
+      "judge_reason": "It confirms cancellation and date but omits refund/proration details and adds possibly inaccurate info about keeping the desk."
+    },
+    {
+      "id": "EM-038",
+      "category": "technical_support",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.474,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.938,
+        "overall": 67.2
+      },
+      "judge_reason": "Accurately addresses all points with clear steps, but could show a bit more empathy."
+    },
+    {
+      "id": "EM-044",
+      "category": "general_inquiry",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.168,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 67.1
+      },
+      "judge_reason": "The reply accurately answers the thermostat query, offers further assistance, uses a friendly tone, and is clear and well\u2011written."
+    },
+    {
+      "id": "EM-060",
+      "category": "feature_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.238,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 64.3
+      },
+      "judge_reason": "The reply acknowledges the request, thanks the customer, sets realistic roadmap expectations, and is friendly and well\u2011written."
+    },
+    {
+      "id": "EM-008",
+      "category": "shipping_delay",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.638,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 80.3
+      },
+      "judge_reason": "The reply addresses all required points with an apologetic, clear, and professional tone."
+    },
+    {
+      "id": "EM-019",
+      "category": "account_access",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.65,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 68.0
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear next step, includes a timeframe, and is empathetic and well\u2011written."
+    },
+    {
+      "id": "EM-005",
+      "category": "refund_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.763,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 91.5
+      },
+      "judge_reason": "The reply accurately addresses all required points with a friendly, clear, and professional tone."
+    },
+    {
+      "id": "EM-042",
+      "category": "technical_support",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.284,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 60.7
+      },
+      "judge_reason": "The reply acknowledges the issue, gives clear troubleshooting steps, offers escalation, and does so with an empathetic, professional tone."
+    },
+    {
+      "id": "EM-054",
+      "category": "positive_feedback",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.086,
+        "tone": 1.0,
+        "actionability": 0.6,
+        "llm_judge": 1.0,
+        "overall": 65.2
+      },
+      "judge_reason": "The reply thanks the customer and acknowledges the specific praise, with accurate, appropriate, and well\u2011written language."
+    },
+    {
+      "id": "EM-050",
+      "category": "positive_feedback",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.253,
+        "tone": 1.0,
+        "actionability": 0.6,
+        "llm_judge": 1.0,
+        "overall": 56.1
+      },
+      "judge_reason": "The reply thanks the customer and acknowledges the specific praise without errors, covering all required points in a friendly, professional tone."
+    },
+    {
+      "id": "EM-032",
+      "category": "cancellation_request",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.724,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 70.3
+      },
+      "judge_reason": "The reply confirms cancellation and effective date but omits any mention of refund or proration policy."
+    },
+    {
+      "id": "EM-056",
+      "category": "feature_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.396,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 62.9
+      },
+      "judge_reason": "The reply acknowledges the request, sets realistic roadmap expectations, thanks the customer, and does so in an empathetic, clear, professional manner."
+    },
+    {
+      "id": "EM-018",
+      "category": "billing_issue",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.615,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 78.1
+      },
+      "judge_reason": "Accurately addresses all points but lacks a stronger apology or empathy for the customer's annoyance."
+    },
+    {
+      "id": "EM-016",
+      "category": "billing_issue",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.73,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 0.938,
+        "overall": 82.2
+      },
+      "judge_reason": "Addresses all required points clearly, but could show a bit more empathy for the unexpected charge."
+    },
+    {
+      "id": "EM-017",
+      "category": "billing_issue",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 1.0,
+        "relevance": 0.611,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.812,
+        "overall": 82.8
+      },
+      "judge_reason": "The reply invents a subscription renewal explanation not provided in the query, affecting factual accuracy."
+    },
+    {
+      "id": "EM-045",
+      "category": "general_inquiry",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.162,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.938,
+        "overall": 65.1
+      },
+      "judge_reason": "The reply answers the product question and offers further help, with a friendly tone and clear writing, though the product details may be assumed rather than verified."
+    },
+    {
+      "id": "EM-031",
+      "category": "cancellation_request",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.629,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 72.2
+      },
+      "judge_reason": "The reply confirms cancellation and date but fails to address the required refund/proration policy."
+    },
+    {
+      "id": "EM-011",
+      "category": "shipping_delay",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.25,
+        "relevance": 0.5,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 71.3
+      },
+      "judge_reason": "The reply acknowledges the delay, references the order, gives a new estimate, apologizes, and does so in an empathetic, clear manner."
+    },
+    {
+      "id": "EM-051",
+      "category": "positive_feedback",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.142,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 47.3
+      },
+      "judge_reason": "The reply thanks the customer, acknowledges the specific praise, and does so in an empathetic, clear, professional manner without errors."
+    },
+    {
+      "id": "EM-055",
+      "category": "feature_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.378,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 58.8
+      },
+      "judge_reason": "The reply acknowledges the request, sets roadmap expectations, thanks the customer, and does so in a clear, empathetic, professional tone."
+    },
+    {
+      "id": "EM-028",
+      "category": "product_defect",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.75,
+        "relevance": 0.568,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 81.4
+      },
+      "judge_reason": "The reply apologizes, references the order, and offers a replacement with clear next steps, but omits the alternative refund option required for completeness."
+    },
+    {
+      "id": "EM-033",
+      "category": "cancellation_request",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.667,
+        "relevance": 0.193,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.438,
+        "overall": 58.7
+      },
+      "judge_reason": "Missing confirmation, effective date, and refund policy; otherwise polite and empathetic tone."
+    },
+    {
+      "id": "EM-047",
+      "category": "general_inquiry",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.151,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.938,
+        "overall": 52.4
+      },
+      "judge_reason": "The reply answers the product question and offers further assistance with a friendly tone, though it may include unverified specs."
+    },
+    {
+      "id": "EM-040",
+      "category": "technical_support",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.311,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 61.2
+      },
+      "judge_reason": "The reply acknowledges the issue, gives clear troubleshooting steps, and offers an escalation path with an empathetic tone."
+    },
+    {
+      "id": "EM-029",
+      "category": "product_defect",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.75,
+        "relevance": 0.573,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 81.5
+      },
+      "judge_reason": "The reply omits offering a refund as an alternative, which was required."
+    },
+    {
+      "id": "EM-049",
+      "category": "positive_feedback",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.094,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 53.1
+      },
+      "judge_reason": "The reply thanks the customer, acknowledges the praise and July\u202f3 setup, and does so in a friendly, clear, professional manner."
+    },
+    {
+      "id": "EM-021",
+      "category": "account_access",
+      "tone": "urgent",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.576,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 74.9
+      },
+      "judge_reason": "The reply acknowledges the issue, gives a clear next step, includes a timeframe, and is empathetic and well\u2011written."
+    },
+    {
+      "id": "EM-039",
+      "category": "technical_support",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.616,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.875,
+        "overall": 59.8
+      },
+      "judge_reason": "Addresses all required points clearly but could be more explicitly apologetic and empathetic."
+    },
+    {
+      "id": "EM-036",
+      "category": "cancellation_request",
+      "tone": "frustrated",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.75,
+        "tone": 0.3,
+        "actionability": 1.0,
+        "llm_judge": 0.812,
+        "overall": 62.2
+      },
+      "judge_reason": "The reply confirms cancellation and effective date but omits any mention of refund or proration policy."
+    },
+    {
+      "id": "EM-034",
+      "category": "cancellation_request",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.333,
+        "relevance": 0.866,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 0.75,
+        "overall": 69.4
+      },
+      "judge_reason": "The reply confirms cancellation and date but omits the required refund/proration policy information."
+    },
+    {
+      "id": "EM-043",
+      "category": "general_inquiry",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.154,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 66.8
+      },
+      "judge_reason": "The reply fully answers the query, offers further assistance, and does so in a friendly, professional manner."
+    },
+    {
+      "id": "EM-030",
+      "category": "product_defect",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.356,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 74.6
+      },
+      "judge_reason": "The reply apologizes, cites the order, offers replacement or refund, and gives clear next steps, all in a courteous, professional tone."
+    },
+    {
+      "id": "EM-052",
+      "category": "positive_feedback",
+      "tone": "confused",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.0,
+        "relevance": 0.317,
+        "tone": 0.75,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 57.6
+      },
+      "judge_reason": "The reply thanks the customer and acknowledges the specific praise without errors, covering all required points in a friendly, professional tone."
+    },
+    {
+      "id": "EM-009",
+      "category": "shipping_delay",
+      "tone": "polite",
+      "mode": "groq",
+      "scores": {
+        "coverage": 0.5,
+        "relevance": 0.619,
+        "tone": 1.0,
+        "actionability": 1.0,
+        "llm_judge": 1.0,
+        "overall": 79.9
+      },
+      "judge_reason": "The reply addresses all required points accurately, with an empathetic tone and clear, professional language."
+    }
+  ],
+  "aggregate": {
+    "n_responses": 60,
+    "judge_enabled": true,
+    "judge_failures": 0,
+    "avg_coverage": 0.458,
+    "avg_relevance": 0.488,
+    "avg_tone": 0.807,
+    "avg_actionability": 0.987,
+    "avg_overall": 71.2,
+    "category_breakdown": {
+      "account_access": 69.8,
+      "billing_issue": 78.2,
+      "cancellation_request": 65.9,
+      "feature_request": 66.4,
+      "general_inquiry": 63.5,
+      "positive_feedback": 54.5,
+      "product_defect": 80.7,
+      "refund_request": 92.4,
+      "shipping_delay": 76.5,
+      "technical_support": 64.0
+    },
+    "weights": {
+      "coverage": 0.25,
+      "relevance": 0.2,
+      "tone": 0.15,
+      "actionability": 0.1,
+      "llm_judge": 0.3
+    },
+    "avg_llm_judge": 0.932
+  }
+}
