@@ -30,16 +30,20 @@ strongest evidence because it needs no external model and no human labels:
 the ground truth is "a broken reply must score lower than the good one."
 
 --------------------------------------------------------------------------
-CHECK 2 - Agreement with the LLM judge (runs if scores.json has judge data)
+CHECK 2 - Agreement with the LLM judge, across a quality spectrum
+          (runs when GROQ_API_KEY is set)
 --------------------------------------------------------------------------
 The 4 heuristics and the LLM judge are INDEPENDENT methods of assessing the
-same thing. If they broadly agree (positive correlation across all 60
-responses), that's evidence both are tracking a real underlying "quality"
-rather than each measuring noise. We report Pearson (linear) and Spearman
-(rank) correlation between the heuristic composite and the judge score.
-Strong-but-imperfect correlation is the ideal result: they agree on the
-big picture, and the disagreements are exactly the responses worth a human
-look (which is why we keep BOTH signals rather than collapsing to one).
+same thing, so if both track real quality they should RANK replies the same
+way. Correlation is only meaningful when quality actually varies - so rather
+than correlating over the uniformly-good production set, this check builds a
+deliberate spectrum: for a sample of emails it scores four replies each
+(gold -> real LLM reply -> fallback template -> wrong reply) with BOTH methods,
+then reports Pearson (linear) and Spearman (rank) correlation across them.
+A strong positive correlation is direct evidence both are tracking a real
+underlying "quality"; it's intentionally not 1.0, and the disagreements are
+exactly the responses worth a human look (which is why we keep BOTH signals
+rather than collapsing to one).
 """
 
 import json
@@ -342,9 +346,10 @@ def write_report(pert, corr):
                      f"near zero (Pearson {prod['pearson']}). These replies are all good "
                      f"grounded LLM output, so the big good-vs-bad signal both methods agree "
                      f"on is absent; what remains is where the two *legitimately* diverge - "
-                     f"the lexical heuristics (coverage/relevance) penalize valid paraphrases "
-                     f"and terse-but-correct replies (e.g. short positive-feedback "
-                     f"acknowledgements), while the semantic judge does not. That divergence "
+                     f"the lexical coverage heuristic (and TF-IDF relevance, if the semantic "
+                     f"backend isn't installed) under-credits terse-but-correct replies "
+                     f"(e.g. short positive-feedback acknowledgements), while the holistic "
+                     f"judge does not. That divergence "
                      f"among already-good replies is exactly the signal worth keeping both "
                      f"metrics for; the spectrum check above confirms that once clearly-poor "
                      f"replies are included, the two agree strongly on the quality ordering.\n")

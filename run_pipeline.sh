@@ -8,11 +8,11 @@ set -e
 
 cd "$(dirname "$0")"
 
-echo "== 1/3: Building dataset =="
+echo "== 1/4: Building dataset =="
 python3 data/generate_dataset.py
 
 echo ""
-echo "== 2/3: Generating replies =="
+echo "== 2/4: Generating replies =="
 python3 generator/generate_replies.py "$@"
 
 echo ""

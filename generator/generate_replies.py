@@ -3,6 +3,12 @@ generate_replies.py
 
 Generates a customer-support reply for every email in data/dataset.json.
 
+Grounding (RAG): for each incoming email we retrieve the k most similar PAST
+emails (leave-one-out, so the query's own gold reply never leaks) and supply
+their (email -> reply we sent) pairs to the model as multi-turn few-shot
+examples. Retrieval uses sentence-embedding similarity when available and
+falls back to TF-IDF (see --retrieval / --grounding / --shots).
+
 Three provider modes, chosen automatically by what's available (in this
 priority order):
 

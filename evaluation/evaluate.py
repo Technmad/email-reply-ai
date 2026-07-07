@@ -18,11 +18,12 @@ them with fixed, documented weights:
      This is the most important dimension for a support inbox: a reply
      that reads beautifully but ignores the refund amount is a bad reply.
 
-  2. Relevance / semantic alignment (30%) - TF-IDF cosine similarity
-     between the generated reply and the human-authored `gold_reply`.
-     TF-IDF is used instead of a hosted embedding API so the evaluator
-     has zero external dependencies and runs fully offline/free - a
-     deliberate tradeoff of some semantic nuance for full reproducibility.
+  2. Relevance / semantic alignment (30%) - similarity between the
+     generated reply and the human-authored `gold_reply`. Uses a local
+     sentence-embedding model (all-MiniLM-L6-v2) when available, which
+     credits valid paraphrases; falls back to lexical TF-IDF cosine
+     otherwise so the evaluator still runs fully offline/free. The chosen
+     backend is recorded in the output.
 
   3. Tone appropriateness (20%) - does the reply contain empathetic/
      de-escalating language when the customer's tone is frustrated or
