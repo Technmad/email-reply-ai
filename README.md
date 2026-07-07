@@ -20,7 +20,7 @@ tests/           smoke tests for the core invariants (leave-one-out, discriminat
 run_pipeline.sh  runs all four steps in order
 ```
 
-> **Repository:** _<add your public GitHub URL here>_
+> **Repository:** _<https://github.com/Technmad/email-reply-ai>_
 
 ---
 
